@@ -54,7 +54,10 @@ function Index() {
             <div className="card-sub">
               We&apos;re preparing our first pilot at a UK airport and looking for our first
               partners: airports, Meet &amp; Greet valet operators and parking booking platforms.
-              Join the waitlist for launch news.
+            </div>
+            <div className="card-sub">
+              Want AERO-RESCUE NET at your airport? Show your support: join the waitlist for launch
+              news.
             </div>
 
             {joined && (
