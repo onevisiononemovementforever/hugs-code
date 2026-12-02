@@ -9,3 +9,4 @@
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
 - GitHub Pages deploy: after `vite build`, `scripts/prerender.mjs` renders routes from dist/server into dist/client/*.html — the build emits no index.html on its own. Add new routes to its list.
+- Campaign submissions use native Brevo POSTs with a hidden iframe and client schema validation, matching the homepage; Brevo is the chosen destination and owns server-side validation and delivery.
