@@ -4,7 +4,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 
 // Contact address for privacy requests, shown on this page.
 const CONTACT_EMAIL = "admin@onevisiononemovementforever.com";
-const LAST_UPDATED = "23 October 2026";
+const LAST_UPDATED = "2 December 2026";
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({
@@ -12,7 +12,8 @@ export const Route = createFileRoute("/privacy")({
       { title: "Privacy notice | AERO-RESCUE NET" },
       {
         name: "description",
-        content: "How AERO-RESCUE NET uses the information collected on this website and waitlist.",
+        content:
+          "How AERO-RESCUE NET uses the information collected on this website and its waitlists.",
       },
     ],
   }),
@@ -36,7 +37,7 @@ function Privacy() {
       </header>
 
       <article className="legal-page">
-        <h1>Privacy notice: AERO-RESCUE NET website and waitlist</h1>
+        <h1>Privacy notice: AERO-RESCUE NET website and waitlists</h1>
         <p className="updated">Last updated: {LAST_UPDATED}</p>
 
         <h2>Who we are</h2>
@@ -45,16 +46,26 @@ function Privacy() {
           Ireland (company number NI744016). Registered office: Ardilaun House, Pennybridge
           Industrial Estate, Unit 22P, Ballymena, Co. Antrim, BT42 3HB. We are the data controller
           for information collected on this website. We are registered with the Information
-          Commissioner&apos;s Office (ICO), registration number ZC302784.
-          Contact: <Mail />.
+          Commissioner&apos;s Office (ICO), registration number ZC302784. Contact: <Mail />.
         </p>
 
         <h2>What we collect and why</h2>
         <ul>
           <li>
-            <strong>Your email address</strong>, when you join the waitlist. We use it only to send
-            you updates about the launch of AERO-RESCUE NET. Our lawful basis is your consent, which
-            you give by joining and confirming your email address. You can withdraw it at any time.
+            <strong>Your email address</strong>, when you join a list on this website.
+            <ul>
+              <li>
+                <strong>AERO-RESCUE NET waitlist:</strong> we use it only to send you updates about
+                the launch of AERO-RESCUE NET.
+              </li>
+              <li>
+                <strong>APD REFUND launch list:</strong> we use it only to tell you when APD REFUND
+                launches. We send you news about AERO-RESCUE NET only if you tick the separate box
+                for that.
+              </li>
+            </ul>
+            Our lawful basis is your consent, which you give by joining and confirming your email
+            address. You can withdraw it at any time.
           </li>
           <li>
             <strong>Basic technical information</strong> that our website host records
@@ -67,17 +78,17 @@ function Privacy() {
         <h2>Who we share it with</h2>
         <p>
           Only the service providers that run this website and the waitlist for us: Brevo, which
-          stores the waitlist and sends our emails (including the email asking you to confirm your
-          sign-up), and GitHub Pages, which hosts this website.
-          They process it on our instructions. We do not sell your information or use it for
-          advertising. If a provider stores information outside the UK, it does so with safeguards
-          recognised under UK data protection law.
+          stores the lists and sends our emails (including the email asking you to confirm your
+          sign-up), and GitHub Pages, which hosts this website. They process it on our instructions.
+          We do not sell your information or use it for advertising. If a provider stores
+          information outside the UK, it does so with safeguards recognised under UK data protection
+          law.
         </p>
 
         <h2>How long we keep it</h2>
         <p>
-          We keep your email address until you unsubscribe or ask us to delete it. If we close the
-          waitlist, we delete the list.
+          We keep your email address until you unsubscribe or ask us to delete it. If we close a
+          list, we delete it.
         </p>
 
         <h2>Your rights</h2>
@@ -90,6 +101,13 @@ function Privacy() {
             ico.org.uk
           </a>
           ).
+        </p>
+
+        <h2>APD REFUND</h2>
+        <p>
+          APD REFUND is a free tool from AERO-RESCUE NET for passengers who did not take a flight.
+          It is in development. When it opens it will have its own privacy notice. It does not store
+          the details you enter: your request is created in memory and not kept.
         </p>
 
         <h2>The AERO-RESCUE NET app</h2>
