@@ -110,6 +110,47 @@ function Privacy() {
           the details you enter: your request is created in memory and not kept.
         </p>
 
+        <h2>It&apos;s Not Fair campaign supporters</h2>
+        <p>
+          If you join our It&apos;s Not Fair campaign (asking airlines to refund Air Passenger Duty
+          automatically when passengers don&apos;t fly), we keep:
+        </p>
+        <ul style={{ listStyleType: "disc" }}>
+          <li>your email address;</li>
+          <li>
+            anything else you choose to give: first name, postcode, airline, whether you have lost
+            APD, and your story;
+          </li>
+          <li>which optional boxes you ticked.</li>
+        </ul>
+        <p>
+          Why: to send you campaign updates, and to show MPs, the government and journalists how
+          many people support the campaign and roughly where they live. We only ever share totals,
+          never names or emails.
+        </p>
+        <p>
+          Sensitive information: supporting a campaign to change the law may show your political
+          opinions, which the law treats as special category data. We hold it only with your
+          explicit consent: the box you tick on the form, confirmed by the email we send you (UK
+          GDPR Articles 6(1)(a) and 9(2)(a)). You can withdraw consent at any time.
+        </p>
+        <p>
+          Your story: we quote it publicly only if you ticked that box, and then only with your
+          first name and town.
+        </p>
+        <p>
+          Petitions: we never sign anything for you. If we start a Parliament petition, we&apos;ll
+          email you the link so you can sign it yourself.
+        </p>
+        <p>
+          This list is kept separate from our other lists and is never sold or shared. Brevo stores
+          it for us. We keep it until you leave or the campaign ends; when it ends we delete the
+          list, including stories, within 3 months.
+        </p>
+        <p>
+          To leave, use the link in any email, or write to <Mail />.
+        </p>
+
         <h2>The AERO-RESCUE NET app</h2>
         <p>
           The AERO-RESCUE NET app is in development. It will have its own privacy notice, available
