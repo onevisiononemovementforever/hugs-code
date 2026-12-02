@@ -110,10 +110,10 @@ function Privacy() {
           the details you enter: your request is created in memory and not kept.
         </p>
 
-        <h2>It&apos;s Not Fair campaign supporters</h2>
+        <h2>&quot;It&apos;s Not Fair&quot; campaign supporters</h2>
         <p>
-          If you join our It&apos;s Not Fair campaign (asking airlines to refund Air Passenger Duty
-          automatically when passengers don&apos;t fly), we keep:
+          If you join our &quot;It&apos;s Not Fair&quot; campaign (asking airlines to refund Air
+          Passenger Duty automatically when passengers don&apos;t fly), we keep:
         </p>
         <ul style={{ listStyleType: "disc" }}>
           <li>your email address;</li>

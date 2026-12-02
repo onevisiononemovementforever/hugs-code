@@ -7,9 +7,9 @@ import { campaignSchema } from "@/lib/campaign-form";
 
 const BREVO_FORM_URL =
   "https://7d274fe0.sibforms.com/serve/MUIFAO6iVaIW7-v2dAcerUakyYhGfI9p0d4T2I5ZxvQYZ-wb-aqP2xy5P3xh9i0I9jJMNeBwM9vKurBs9nsERs0eNlL7SgvVqp3NMRk0kW5RzVDVbfF0yUHah2KVYFATOEdrD8Z4oD4e1yZ5rWG9KFRPs8ug0Xv5GvSrEsLDthZGseKfh0YjZj0uVExROOvUGFV9Cwfn9IPpPV5OoQ==";
-const TITLE = "It's Not Fair | AERO-RESCUE NET";
+const TITLE = '"It\'s Not Fair" | AERO-RESCUE NET';
 const DESCRIPTION =
-  "Airlines should refund Air Passenger Duty automatically when you don't fly. Join the It's Not Fair campaign.";
+  "Airlines should refund Air Passenger Duty automatically when you don't fly. Join the \"It's Not Fair\" campaign.";
 
 export const Route = createFileRoute("/its-not-fair")({
   head: () => ({
@@ -47,17 +47,25 @@ function CampaignPage() {
   return (
     <div className="arn-page campaign-page">
       <header>
-        <Link to="/" className="brand">AERO-RESCUE NET</Link>
-        <Link to="/" className="badge">Home</Link>
+        <Link to="/" className="brand">
+          AERO-RESCUE NET
+        </Link>
+        <Link to="/" className="badge">
+          Home
+        </Link>
       </header>
 
       <article className="legal-page campaign-content">
-        <h1>It&apos;s Not Fair</h1>
+        <h1>&quot;It&apos;s Not Fair&quot;</h1>
         <p className="campaign-intro">
-          Airlines should refund Air Passenger Duty automatically, to the card you paid with, when you don&apos;t fly.
+          Airlines should refund Air Passenger Duty automatically, to the card you paid with, when
+          you don&apos;t fly.
         </p>
         <p>
-          Air Passenger Duty (APD) is a tax added to your ticket. If you don&apos;t fly, the airline doesn&apos;t have to pay it to HMRC, but it usually keeps it unless you ask, and some airlines charge a fee to give it back. An estimated £44.7m is owed to UK passengers (Go.Compare, November 2024).
+          Air Passenger Duty (APD) is a tax added to your ticket. If you don&apos;t fly, the airline
+          doesn&apos;t have to pay it to HMRC, but it usually keeps it unless you ask, and some
+          airlines charge a fee to give it back. An estimated £44.7m is owed to UK passengers
+          (Go.Compare, November 2024).
         </p>
 
         <h2>What we&apos;re asking for</h2>
@@ -75,22 +83,51 @@ function CampaignPage() {
               Thank you. Please check your email and click the link to confirm you want to join.
             </div>
           )}
-          <form action={BREVO_FORM_URL} method="POST" target="brevo-submit" hidden={joined} onSubmit={handleSubmit}>
+          <form
+            action={BREVO_FORM_URL}
+            method="POST"
+            target="brevo-submit"
+            hidden={joined}
+            onSubmit={handleSubmit}
+          >
             <div className="campaign-fields">
               <div className="campaign-field">
                 <label htmlFor="campaign-email">Email address</label>
-                <input id="campaign-email" name="EMAIL" type="email" required maxLength={255} autoComplete="email" />
+                <input
+                  id="campaign-email"
+                  name="EMAIL"
+                  type="email"
+                  required
+                  maxLength={255}
+                  autoComplete="email"
+                />
               </div>
               <div className="campaign-field">
                 <label htmlFor="campaign-firstname">First name (optional)</label>
-                <input id="campaign-firstname" name="FIRSTNAME" type="text" maxLength={200} autoComplete="given-name" />
+                <input
+                  id="campaign-firstname"
+                  name="FIRSTNAME"
+                  type="text"
+                  maxLength={200}
+                  autoComplete="given-name"
+                />
               </div>
               <div className="campaign-field">
-                <label htmlFor="campaign-postcode">Postcode (optional, so we can tell MPs where supporters live)</label>
-                <input id="campaign-postcode" name="INF_POSTCODE" type="text" maxLength={200} autoComplete="postal-code" />
+                <label htmlFor="campaign-postcode">
+                  Postcode (optional, so we can tell MPs where supporters live)
+                </label>
+                <input
+                  id="campaign-postcode"
+                  name="INF_POSTCODE"
+                  type="text"
+                  maxLength={200}
+                  autoComplete="postal-code"
+                />
               </div>
               <div className="campaign-field">
-                <label htmlFor="campaign-lost-apd">Have you ever not flown and not got your APD back? (optional)</label>
+                <label htmlFor="campaign-lost-apd">
+                  Have you ever not flown and not got your APD back? (optional)
+                </label>
                 <select id="campaign-lost-apd" name="INF_LOST_APD" defaultValue="">
                   <option value="">Select one</option>
                   <option value="1">Yes</option>
@@ -112,18 +149,40 @@ function CampaignPage() {
                   aria-describedby="campaign-story-note campaign-story-count"
                   onChange={(event) => setStoryLength(event.target.value.length)}
                 />
-                <small id="campaign-story-count" className="campaign-story-count" aria-live="polite">{storyLength} / 500</small>
-                <small id="campaign-story-note">Please don&apos;t include booking references, card details or other people&apos;s names.</small>
+                <small
+                  id="campaign-story-count"
+                  className="campaign-story-count"
+                  aria-live="polite"
+                >
+                  {storyLength} / 500
+                </small>
+                <small id="campaign-story-note">
+                  Please don&apos;t include booking references, card details or other people&apos;s
+                  names.
+                </small>
               </div>
             </div>
 
             <div className="campaign-consents">
               <div>
                 <label className="campaign-check" htmlFor="campaign-consent">
-                  <input id="campaign-consent" name="OPT_IN" type="checkbox" value="1" required aria-describedby="campaign-leave-note" />
-                  <span>Yes, keep me updated about the It&apos;s Not Fair campaign. I agree you can keep my details as a campaign supporter, as explained in the <Link to="/privacy">privacy notice</Link>.</span>
+                  <input
+                    id="campaign-consent"
+                    name="OPT_IN"
+                    type="checkbox"
+                    value="1"
+                    required
+                    aria-describedby="campaign-leave-note"
+                  />
+                  <span>
+                    Yes, keep me updated about the &quot;It&apos;s Not Fair&quot; campaign. I agree
+                    you can keep my details as a campaign supporter, as explained in the{" "}
+                    <Link to="/privacy">privacy notice</Link>.
+                  </span>
                 </label>
-                <small id="campaign-leave-note" className="campaign-check-note">You can leave at any time using the link in every email.</small>
+                <small id="campaign-leave-note" className="campaign-check-note">
+                  You can leave at any time using the link in every email.
+                </small>
               </div>
               <label className="campaign-check" htmlFor="campaign-quote">
                 <input id="campaign-quote" name="INF_QUOTE_OK" type="checkbox" value="1" />
@@ -138,15 +197,30 @@ function CampaignPage() {
                 <span>Send me occasional news about AERO-RESCUE NET.</span>
               </label>
             </div>
-            {error && <p className="campaign-error" role="alert">{error}</p>}
-            <Button type="submit" className="campaign-submit">Join the campaign</Button>
-            <input type="text" name="email_address_check" defaultValue="" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hp-field" />
+            {error && (
+              <p className="campaign-error" role="alert">
+                {error}
+              </p>
+            )}
+            <Button type="submit" className="campaign-submit">
+              Join the campaign
+            </Button>
+            <input
+              type="text"
+              name="email_address_check"
+              defaultValue=""
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              className="hp-field"
+            />
             <input type="hidden" name="locale" value="en" />
             <input type="hidden" name="html_type" value="simple" />
           </form>
           <iframe name="brevo-submit" title="Campaign sign-up" className="hp-field" />
           <p className="campaign-footer-note">
-            Run by AERO-RESCUE NET, a trading name of ONEVISIONONEMOVEMENTFOREVER LTD. We never share supporters&apos; details. <Link to="/privacy">Privacy notice.</Link>
+            Run by AERO-RESCUE NET, a trading name of ONEVISIONONEMOVEMENTFOREVER LTD. We never
+            share supporters&apos; details. <Link to="/privacy">Privacy notice.</Link>
           </p>
         </section>
       </article>
