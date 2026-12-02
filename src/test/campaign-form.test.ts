@@ -21,9 +21,9 @@ describe("Campaign consent and input", () => {
     expect(campaignSchema.safeParse({ ...supporter, EMAIL: "" }).success).toBe(false);
     expect(campaignSchema.safeParse({ ...supporter, EMAIL: "not-an-email" }).success).toBe(false);
   });
-  it("allows 1000 story characters and rejects 1001", () => {
-    expect(campaignSchema.safeParse({ ...supporter, INF_STORY: "x".repeat(1000) }).success).toBe(true);
-    expect(campaignSchema.safeParse({ ...supporter, INF_STORY: "x".repeat(1001) }).success).toBe(false);
+  it("allows 500 story characters and rejects 501", () => {
+    expect(campaignSchema.safeParse({ ...supporter, INF_STORY: "x".repeat(500) }).success).toBe(true);
+    expect(campaignSchema.safeParse({ ...supporter, INF_STORY: "x".repeat(501) }).success).toBe(false);
   });
   it("accepts only the supplied APD option values, including the optional blank", () => {
     for (const value of ["", "1", "2", "3"]) {

@@ -30,6 +30,7 @@ export const Route = createFileRoute("/its-not-fair")({
 function CampaignPage() {
   const [joined, setJoined] = useState(false);
   const [error, setError] = useState("");
+  const [storyLength, setStoryLength] = useState(0);
 
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     const result = campaignSchema.safeParse(Object.fromEntries(new FormData(event.currentTarget)));
@@ -103,7 +104,15 @@ function CampaignPage() {
               </div>
               <div className="campaign-field">
                 <label htmlFor="campaign-story">Your story, in a few lines (optional)</label>
-                <textarea id="campaign-story" name="INF_STORY" maxLength={1000} rows={5} aria-describedby="campaign-story-note" />
+                <textarea
+                  id="campaign-story"
+                  name="INF_STORY"
+                  maxLength={500}
+                  rows={5}
+                  aria-describedby="campaign-story-note campaign-story-count"
+                  onChange={(event) => setStoryLength(event.target.value.length)}
+                />
+                <small id="campaign-story-count" className="campaign-story-count" aria-live="polite">{storyLength} / 500</small>
                 <small id="campaign-story-note">Please don&apos;t include booking references, card details or other people&apos;s names.</small>
               </div>
             </div>
