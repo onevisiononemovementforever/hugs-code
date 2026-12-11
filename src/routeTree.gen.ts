@@ -10,12 +10,18 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ApdRefundRouteImport } from './routes/apd-refund'
 import { Route as ItsNotFairRouteImport } from './routes/its-not-fair'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApdRefundRoute = ApdRefundRouteImport.update({
+  id: '/apd-refund',
+  path: '/apd-refund',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ItsNotFairRoute = ItsNotFairRouteImport.update({
@@ -31,30 +37,34 @@ const PrivacyRoute = PrivacyRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/apd-refund': typeof ApdRefundRoute
   '/its-not-fair': typeof ItsNotFairRoute
   '/privacy': typeof PrivacyRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/apd-refund': typeof ApdRefundRoute
   '/its-not-fair': typeof ItsNotFairRoute
   '/privacy': typeof PrivacyRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/apd-refund': typeof ApdRefundRoute
   '/its-not-fair': typeof ItsNotFairRoute
   '/privacy': typeof PrivacyRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/its-not-fair' | '/privacy'
+  fullPaths: '/' | '/apd-refund' | '/its-not-fair' | '/privacy'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/its-not-fair' | '/privacy'
-  id: '__root__' | '/' | '/its-not-fair' | '/privacy'
+  to: '/' | '/apd-refund' | '/its-not-fair' | '/privacy'
+  id: '__root__' | '/' | '/apd-refund' | '/its-not-fair' | '/privacy'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ApdRefundRoute: typeof ApdRefundRoute
   ItsNotFairRoute: typeof ItsNotFairRoute
   PrivacyRoute: typeof PrivacyRoute
 }
@@ -66,6 +76,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/apd-refund': {
+      id: '/apd-refund'
+      path: '/apd-refund'
+      fullPath: '/apd-refund'
+      preLoaderRoute: typeof ApdRefundRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/its-not-fair': {
@@ -87,6 +104,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ApdRefundRoute: ApdRefundRoute,
   ItsNotFairRoute: ItsNotFairRoute,
   PrivacyRoute: PrivacyRoute,
 }
