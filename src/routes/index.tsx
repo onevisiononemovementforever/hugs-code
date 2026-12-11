@@ -46,7 +46,7 @@ function Index() {
             AERO-RESCUE NET gets you to the terminal faster. Drive straight to the terminal
             drop-off, hand your keys to a Meet &amp; Greet valet, and they park your car in the car
             park you&apos;ve already booked. Up to 40 minutes faster than parking and taking the
-            shuttle. £120, charged only once your drop-off is confirmed.
+            shuttle.
           </p>
 
           <div className="waitlist-card">
